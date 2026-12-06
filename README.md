@@ -1,16 +1,15 @@
-## Hi there 👋
+<h1 align="center">Ford Xiao <code>~/smallfan</code></h1>
 
-<!--
-**Smallfan/Smallfan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <strong>Senior Engineering Manager</strong> · <strong>Senior Staff Software Engineer</strong><br>
+  at <strong>Sound Group Inc.</strong>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  Guangzhou, China · <a href="https://smallfan.top/about/">About me ↗</a> · <a href="https://smallfan.top/">Technical blog ↗</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I lead engineering teams and stay hands-on with mobile and backend architecture. I’m interested in how systems evolve, how to track down performance bottlenecks, and where vibe coding fits into everyday engineering.
+
+Outside of work, I’m into music arranging and classical instruments.
+
